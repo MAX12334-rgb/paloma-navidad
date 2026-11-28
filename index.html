@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Un Mensaje Navideño Para Ti 🎄🕊️</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Tipografías festivas, cálidas y legibles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600&family=Mountains+of+Christmas:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Configuración de fuentes y estilos base */
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .font-christmas {
+            font-family: 'Mountains of Christmas', cursive;
+        }
+
+        .font-romantic {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-handwriting {
+            font-family: 'Caveat', cursive;
+        }
+
+        /* Fondo degradado de noche navideña mágica con aurora invernal */
+        .winter-sky-bg {
+            background: radial-gradient(circle at 50% 20%, #1e3a5f 0%, #0f2942 45%, #09192b 85%, #06101c 100%);
+            background-size: 160% 160%;
+            animation: winterAurora 20s ease-in-out infinite;
+        }
+
+        @keyframes winterAurora {
+            0%, 100% { background-position: 50% 0%; }
+            50% { background-position: 50% 40%; }
+        }
+
+        /* Estrellas parpadeantes en el cielo nocturno */
+        .star-twinkle {
+            animation: twinkle var(--twinkle-dur, 3s) ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.25; transform: scale(0.85); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Parpadeo de guirnalda de luces navideñas */
+        .bulb-glow-red {
+            animation: bulbPulse 1.6s ease-in-out infinite alternate;
+        }
+        .bulb-glow-gold {
+            animation: bulbPulse 1.6s ease-in-out 0.5s infinite alternate;
+        }
+        .bulb-glow-green {
+            animation: bulbPulse 1.6s ease-in-out 1s infinite alternate;
+        }
+
+        @keyframes bulbPulse {
+            0% { opacity: 0.55; filter: brightness(0.9); }
+            100% { opacity: 1; filter: brightness(1.35) drop-shadow(0 0 8px currentColor); }
+        }
+
+        /* Vuelo de entrada de la paloma navideña */
+        @keyframes flyIn {
+            0% {
+                transform: translate(-110vw, -22vh) rotate(-14deg) scale(0.75);
+                opacity: 0;
+            }
+            30% {
+                opacity: 1;
+            }
+            65% {
+                transform: translate(4vw, 3vh) rotate(4deg) scale(1.03);
+            }
+            100% {
+                transform: translate(0, 0) rotate(0deg) scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Flotación constante en el aire invernal */
+        @keyframes hoverFloat {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-11px) rotate(-1.5deg);
+            }
+        }
+
+        .dove-flying-in {
+            animation: flyIn 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .dove-hovering {
+            animation: hoverFloat 3.4s ease-in-out infinite;
+        }
+
+        /* Aleteo de las alas */
+        .wing-back {
+            transform-origin: 112px 92px;
+            animation: flapBack 0.5s ease-in-out infinite alternate;
+        }
+
+        .wing-front {
+            transform-origin: 104px 100px;
+            animation: flapFront 0.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes flapBack {
+            0% { transform: rotate(-18deg) scaleY(0.95); }
+            100% { transform: rotate(22deg) scaleY(0.8); }
+        }
+
+        @keyframes flapFront {
+            0% { transform: rotate(-12deg) scaleY(1); }
+            100% { transform: rotate(28deg) scaleY(0.75); }
+        }
+
+        /* Balanceo del pompón del gorro navideño */
+        .pompom-swing {
+            transform-origin: 132px 58px;
+            animation: pompomBounce 1.7s ease-in-out infinite alternate;
+        }
+
+        @keyframes pompomBounce {
+            0% { transform: rotate(-5deg) translateY(0px); }
+            100% { transform: rotate(7deg) translateY(2px); }
+        }
+
+        /* Balanceo del sobre navideño colgando del pico */
+        .envelope-dangle {
+            transform-origin: 158px 80px;
+            animation: dangle 3.4s ease-in-out infinite;
+        }
+
+        @keyframes dangle {
+            0%, 100% { transform: rotate(-2.5deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        /* Latido del sello festivo */
+        .seal-pulse {
+            transform-origin: 158px 111px;
+            animation: pulseSeal 1.8s ease-in-out infinite;
+        }
+
+        @keyframes pulseSeal {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+        /* Textura de pergamino cálido navideño con borde dorado */
+        .christmas-paper {
+            background-color: #fffcf5;
+            background-image: 
+                radial-gradient(#fde68a 0.7px, transparent 0.7px),
+                linear-gradient(to bottom, rgba(254, 243, 199, 0.35), rgba(254, 226, 226, 0.45));
+            background-size: 22px 22px, 100% 100%;
+            box-shadow: 
+                0 25px 60px -12px rgba(0, 0, 0, 0.55),
+                0 0 0 2px #d97706,
+                inset 0 0 0 5px #fffbeb,
+                inset 0 0 0 6px rgba(185, 28, 28, 0.25);
+        }
+
+        /* Copos de nieve cayendo suavemente */
+        .snowflake {
+            position: fixed;
+            top: -5vh;
+            color: #ffffff;
+            pointer-events: none;
+            z-index: 4;
+            animation: snowFall linear forwards;
+            text-shadow: 0 0 6px rgba(255, 255, 255, 0.75);
+        }
+
+        @keyframes snowFall {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.9;
+            }
+            85% {
+                opacity: 0.85;
+            }
+            100% {
+                transform: translateY(110vh) translateX(var(--drift, 35px)) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Lluvia festiva al abrir la carta */
+        .burst-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 45;
+            animation: fallDown ease-out forwards;
+        }
+
+        @keyframes fallDown {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) translateX(var(--sway, 40px)) rotate(540deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="winter-sky-bg min-h-screen w-full relative overflow-hidden flex flex-col items-center justify-center text-slate-100">
+
+    <!-- Guirnalda superior de luces navideñas cálidas -->
+    <header class="fixed top-0 inset-x-0 z-20 pointer-events-none overflow-hidden">
+        <svg viewBox="0 0 600 44" preserveAspectRatio="none" class="w-full h-11 sm:h-12">
+            <!-- Cable curvo verde oscuro -->
+            <path d="M0,4 Q75,28 150,8 T300,10 T450,8 T600,6" fill="none" stroke="#14532d" stroke-width="2.5"/>
+            <!-- Bombillos alternados -->
+            <g class="bulb-glow-red text-red-500">
+                <rect x="47" y="13" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="50" cy="22" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-gold text-amber-300">
+                <rect x="117" y="11" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="120" cy="20" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-green text-emerald-400">
+                <rect x="197" y="12" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="200" cy="21" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-red text-red-500">
+                <rect x="277" y="11" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="280" cy="20" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-gold text-amber-300">
+                <rect x="357" y="13" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="360" cy="22" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-green text-emerald-400">
+                <rect x="437" y="10" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="440" cy="19" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+            <g class="bulb-glow-red text-red-500">
+                <rect x="527" y="12" width="6" height="4" rx="1" fill="#1e293b"/>
+                <ellipse cx="530" cy="21" rx="4.5" ry="6.5" fill="currentColor"/>
+            </g>
+        </svg>
+    </header>
+
+    <!-- Estrellas de fondo y luna navideña -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <!-- Luna llena dorada suave -->
+        <div class="absolute top-12 left-6 sm:left-14 w-16 h-16 sm:w-24 sm:h-24 rounded-full bg-amber-100/90 shadow-[0_0_50px_15px_rgba(253,230,138,0.28)]"></div>
+        <!-- Estrellitas -->
+        <span class="star-twinkle absolute top-16 left-1/3 text-amber-200 text-xs" style="--twinkle-dur: 2.2s;">✦</span>
+        <span class="star-twinkle absolute top-28 right-1/4 text-white text-sm" style="--twinkle-dur: 3.1s;">✦</span>
+        <span class="star-twinkle absolute top-1/3 left-16 text-amber-100 text-xs" style="--twinkle-dur: 2.7s;">✦</span>
+        <span class="star-twinkle absolute top-1/2 right-12 text-amber-200 text-base" style="--twinkle-dur: 3.5s;">✦</span>
+        <span class="star-twinkle absolute bottom-1/3 left-1/4 text-white text-xs" style="--twinkle-dur: 2.4s;">✦</span>
+    </div>
+
+    <!-- Contenedor de nieve cayendo -->
+    <div id="snow-container" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+
+    <!-- Colinas nevadas y pinos navideños en la parte inferior -->
+    <div class="fixed bottom-0 inset-x-0 pointer-events-none z-0">
+        <svg viewBox="0 0 1440 180" preserveAspectRatio="none" class="w-full h-24 sm:h-36">
+            <!-- Colina trasera azul hielo -->
+            <path d="M0,105 Q360,45 720,100 T1440,80 L1440,180 L0,180 Z" fill="#cbd5e1" opacity="0.35"/>
+            <!-- Pinos navideños silueta -->
+            <g fill="#064e3b" opacity="0.85">
+                <polygon points="120,45 95,115 145,115"/>
+                <polygon points="120,25 100,80 140,80"/>
+                <polygon points="165,65 145,120 185,120"/>
+                <polygon points="1260,50 1235,120 1285,120"/>
+                <polygon points="1260,30 1240,85 1280,85"/>
+                <polygon points="1310,70 1290,125 1330,125"/>
+            </g>
+            <!-- Nieve frontal brillante -->
+            <path d="M0,125 Q420,85 860,130 T1440,105 L1440,180 L0,180 Z" fill="#f8fafc"/>
+        </svg>
+    </div>
+
+    <!-- Botón discreto en esquina superior derecha para personalizar y generar link -->
+    <button id="btn-open-editor" title="Personalizar mensaje navideño" 
+        class="fixed top-9 right-4 z-30 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-red-700/80 hover:bg-red-600 backdrop-blur-md text-amber-50 text-xs sm:text-sm font-medium shadow-lg border border-amber-300/40 transition-all duration-300 cursor-pointer">
+        <span>🎅</span>
+        <span id="editor-btn-label">Personalizar</span>
+    </button>
+
+    <!-- ESCENA PRINCIPAL: Paloma Navideña con Gorro de Santa y Sobre -->
+    <main id="dove-scene" class="relative z-10 flex flex-col items-center justify-center w-full max-w-lg px-4 py-8 transition-all duration-500">
+        
+        <!-- Etiqueta superior festiva -->
+        <div id="recipient-badge" class="opacity-0 transition-opacity duration-700 mb-2 px-5 py-1.5 rounded-full bg-red-800/80 backdrop-blur-md border border-amber-300/60 shadow-lg text-amber-100 text-sm sm:text-base font-medium">
+            🎄 Entrega especial para <span id="badge-to-name" class="font-bold text-amber-300">Señorita Pollo</span> ✨
+        </div>
+
+        <!-- Contenedor animado de la Paloma SVG Navideña -->
+        <div id="dove-wrapper" class="dove-flying-in cursor-pointer select-none group relative w-72 h-64 sm:w-80 sm:h-72 flex items-center justify-center" role="button" tabindex="0" aria-label="Abrir sobre navideño con mensaje">
+            
+            <!-- Aura dorada cálida detrás de la paloma -->
+            <div class="absolute w-48 h-48 bg-amber-200/25 rounded-full blur-2xl group-hover:bg-red-400/30 transition-colors duration-500"></div>
+
+            <!-- SVG Detallado de la Paloma Blanca con Gorro Navideño y Sobre Festivo -->
+            <svg id="dove-svg" viewBox="0 0 220 195" class="w-full h-full drop-shadow-[0_14px_24px_rgba(0,0,0,0.45)] overflow-visible transition-transform duration-300 group-hover:scale-105">
+                <defs>
+                    <!-- Gradiente plumaje blanco nieve -->
+                    <linearGradient id="doveBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="70%" stop-color="#f8fafc"/>
+                        <stop offset="100%" stop-color="#e2e8f0"/>
+                    </linearGradient>
+                    <!-- Gradiente ala trasera -->
+                    <linearGradient id="wingBackGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#f1f5f9"/>
+                        <stop offset="100%" stop-color="#cbd5e1"/>
+                    </linearGradient>
+                    <!-- Gradiente gorro rojo de Santa -->
+                    <linearGradient id="santaHatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ef4444"/>
+                        <stop offset="60%" stop-color="#dc2626"/>
+                        <stop offset="100%" stop-color="#991b1b"/>
+                    </linearGradient>
+                    <!-- Gradiente sobre navideño crema y dorado -->
+                    <linearGradient id="envGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#fffbeb"/>
+                        <stop offset="100%" stop-color="#fef3c7"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- ALA TRASERA -->
+                <g class="wing-back">
+                    <path d="M112,92 C92,50 58,34 44,44 C56,56 64,66 56,74 C68,78 76,84 72,92 C86,95 100,96 112,92 Z" 
+                          fill="url(#wingBackGrad)" stroke="#94a3b8" stroke-width="1.2" stroke-linejoin="round"/>
+                </g>
+
+                <!-- RAMITA DE MUÉRDAGO NAVIDEÑO EN LAS PATITAS -->
+                <g transform="translate(90, 118) rotate(-8)">
+                    <path d="M0,0 Q-14,8 -24,12" stroke="#15803d" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                    <!-- Hojas de acebo -->
+                    <path d="M-8,4 C-14,0 -18,2 -20,6 C-16,8 -12,8 -8,4 Z" fill="#16a34a"/>
+                    <path d="M-12,7 C-16,13 -20,15 -24,14 C-21,10 -17,8 -12,7 Z" fill="#15803d"/>
+                    <!-- Bayas rojas -->
+                    <circle cx="-10" cy="6.5" r="2.2" fill="#dc2626"/>
+                    <circle cx="-13.5" cy="5.5" r="1.8" fill="#ef4444"/>
+                </g>
+
+                <!-- CUERPO Y COLA DE LA PALOMA -->
+                <path d="M24,106 L58,96 C74,88 94,82 114,82 C122,70 132,63 142,66 C150,68 153,75 151,82 C148,92 138,104 124,112 C104,122 76,122 56,113 L26,122 L36,112 Z" 
+                      fill="url(#doveBodyGrad)" stroke="#cbd5e1" stroke-width="1.4" stroke-linejoin="round"/>
+
+                <!-- BUFANDA NAVIDEÑA ROJA Y VERDE EN EL CUELLO -->
+                <path d="M122,82 Q132,90 142,88 L140,94 Q130,96 119,88 Z" fill="#dc2626" stroke="#991b1b" stroke-width="0.8"/>
+                <!-- Punta colgante de la bufanda -->
+                <path d="M124,87 L115,101 L121,103 L128,90 Z" fill="#dc2626"/>
+                <path d="M117,97 L122,99" stroke="#16a34a" stroke-width="2"/>
+
+                <!-- DETALLES DE PLUMAS EN LA COLA -->
+                <path d="M36,112 L52,106 M30,117 L50,110" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round"/>
+
+                <!-- MEJILLA ROSADA Y OJO TIERNO -->
+                <circle cx="141" cy="76" r="2.3" fill="#1e293b"/>
+                <circle cx="141.7" cy="75.3" r="0.75" fill="#ffffff"/>
+                <ellipse cx="137" cy="80.5" rx="3.2" ry="1.8" fill="#fda4af" opacity="0.8"/>
+
+                <!-- PICO DE LA PALOMA -->
+                <path d="M150,76 L161,80 L150,83 Z" fill="#f59e0b" stroke="#d97706" stroke-width="0.8" stroke-linejoin="round"/>
+
+                <!-- GORRO NAVIDEÑO DE SANTA CLAUS EN LA CABEZA -->
+                <g transform="translate(2, -1)">
+                    <!-- Cono rojo caído hacia atrás con pompón animado -->
+                    <g class="pompom-swing">
+                        <path d="M124,65 C124,48 112,38 99,43 C107,48 111,55 112,62 C117,64 121,65 124,65 Z" 
+                              fill="url(#santaHatGrad)" stroke="#991b1b" stroke-width="1" stroke-linejoin="round"/>
+                        <!-- Pompón blanco esponjoso -->
+                        <circle cx="98" cy="43" r="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+                    </g>
+                    <!-- Cuerpo principal del gorro sobre la cabecita -->
+                    <path d="M123,66 C125,53 137,51 144,64 Z" fill="url(#santaHatGrad)" stroke="#991b1b" stroke-width="1" stroke-linejoin="round"/>
+                    <!-- Borde blanco esponjoso del gorro -->
+                    <rect x="121" y="62" width="25" height="6.5" rx="3.2" transform="rotate(6 133 65)" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+                </g>
+
+                <!-- ALA DELANTERA (animada) -->
+                <g class="wing-front">
+                    <path d="M104,98 C82,56 44,44 26,56 C40,68 50,78 40,86 C54,90 66,94 60,102 C76,105 92,104 104,98 Z" 
+                          fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" stroke-linejoin="round"/>
+                    <path d="M90,92 C72,72 54,64 42,62 M86,96 C68,82 54,78 46,78" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+                </g>
+
+                <!-- SOBRE NAVIDEÑO COLGANDO DEL PICO -->
+                <g class="envelope-dangle">
+                    <!-- Listón dorado que une el pico con el sobre -->
+                    <path d="M158,80 L146,94 M158,80 L170,94" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round"/>
+                    
+                    <!-- Cuerpo del sobre con marco rojo navideño -->
+                    <rect x="131" y="93" width="54" height="36" rx="5" fill="url(#envGrad)" stroke="#dc2626" stroke-width="2"/>
+                    
+                    <!-- Solapas del sobre -->
+                    <path d="M132,94 L158,113 L184,94" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M132,128 L149,112 M184,128 L167,112" stroke="#f59e0b" stroke-width="1.2" stroke-linecap="round"/>
+                    
+                    <!-- Sello de lacre rojo y dorado en el centro -->
+                    <g class="seal-pulse">
+                        <circle cx="158" cy="111" r="8" fill="#b91c1c" stroke="#fcd34d" stroke-width="1.3"/>
+                        <path d="M158,115 C158,115 153,111.5 153,108.5 C153,106.8 154.3,105.6 155.8,105.6 C156.8,105.6 157.6,106.2 158,107 C158.4,106.2 159.2,105.6 160.2,105.6 C161.7,105.6 163,106.8 163,108.5 C163,111.5 158,115 158,115 Z" 
+                              fill="#fef3c7"/>
+                    </g>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Indicación interactiva debajo de la paloma -->
+        <div id="tap-prompt" class="opacity-0 transition-all duration-700 mt-4 text-center">
+            <button id="btn-open-envelope" class="group inline-flex flex-col items-center gap-1.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-red-700 via-red-600 to-red-700 hover:from-red-600 hover:to-red-500 shadow-[0_10px_25px_rgba(220,38,38,0.45)] border-2 border-amber-300/80 transition-all duration-300 cursor-pointer active:scale-95">
+                <span class="text-amber-100 font-semibold text-base sm:text-lg flex items-center gap-2">
+                    <span>¡Ho, ho, ho! Tienes una carta</span>
+                    <span class="inline-block animate-bounce">🎁</span>
+                </span>
+                <span class="text-xs sm:text-sm text-amber-200/90 font-normal">
+                    Toca a la paloma navideña o el sobre para abrirlo
+                </span>
+            </button>
+        </div>
+    </main>
+
+    <!-- CARTA NAVIDEÑA DESPLEGADA -->
+    <section id="letter-modal" class="hidden fixed inset-0 z-40 flex items-center justify-center p-4 sm:p-6 bg-slate-950/65 backdrop-blur-sm">
+        <div id="letter-card" class="christmas-paper relative w-full max-w-md rounded-3xl p-6 sm:p-9 text-slate-900 max-h-[88vh] overflow-y-auto">
+            
+            <!-- Adorno superior navideño -->
+            <div class="flex items-center justify-center gap-3 mb-4">
+                <span class="h-px w-12 bg-gradient-to-r from-transparent to-amber-500"></span>
+                <div class="w-10 h-10 rounded-full bg-red-100 border border-amber-300 flex items-center justify-center text-xl shadow-sm">
+                    🎄
+                </div>
+                <span class="h-px w-12 bg-gradient-to-l from-transparent to-amber-500"></span>
+            </div>
+
+            <!-- Saludo -->
+            <h1 class="font-christmas text-3xl sm:text-4xl font-bold text-red-700 mb-3 text-center tracking-wide">
+                Para <span id="letter-to">Señorita Pollo</span> ❄️
+            </h1>
+
+            <!-- Cuerpo del mensaje -->
+            <div class="my-4 px-1">
+                <p id="letter-message" class="text-slate-800 text-base sm:text-lg leading-relaxed whitespace-pre-line text-center font-normal">
+Señorita Pollo,
+
+Esta paloma navideña viene a preguntarte si podemos ir mañana al cine a las 7:20 o 9:40 (ya sabes, en Asia). ¿Qué dices? 🍿🎬🎄
+                </p>
+            </div>
+
+            <!-- Sección de Video dentro de la carta -->
+            <div id="letter-video-container" class="hidden my-5 rounded-2xl overflow-hidden bg-slate-900/5 border-2 border-amber-300/80 shadow-md">
+                <video id="letter-video-player" controls playsinline loop preload="metadata"
+                    class="w-full max-h-60 object-contain bg-slate-950 rounded-t-xl">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+                <div class="flex items-center justify-between px-3 py-2 bg-red-50 text-xs text-red-800 border-t border-amber-200">
+                    <span id="letter-video-caption" class="truncate font-medium">🎬 Video especial</span>
+                    <button type="button" id="btn-toggle-loop" class="shrink-0 ml-2 px-2.5 py-1 rounded-full bg-white hover:bg-red-100 border border-red-200 text-red-700 font-medium transition-colors cursor-pointer">
+                        🔁 Repetir: ON
+                    </button>
+                </div>
+            </div>
+
+            <!-- Firma -->
+            <div class="mt-6 pt-4 border-t border-amber-300/60 text-right">
+                <p id="letter-from" class="font-handwriting text-2xl sm:text-3xl text-red-700 font-bold">
+                    Con todo mi cariño 🎅✨
+                </p>
+            </div>
+
+            <!-- Sección interactiva de respuesta: ¿Sí o No? -->
+            <div id="rsvp-section" class="mt-6 p-4 rounded-2xl bg-red-50/90 border-2 border-amber-300/80 text-center space-y-3">
+                <p id="rsvp-prompt" class="text-sm sm:text-base font-semibold text-red-800">
+                    ¿Entonces qué dices, vamos al cine? 🎬🎄
+                </p>
+                <div id="rsvp-buttons-container" class="flex flex-wrap items-center justify-center gap-3 pt-1">
+                    <button id="btn-yes" type="button" 
+                        class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-500 hover:to-emerald-600 text-white font-bold shadow-md border border-emerald-300 transition-all duration-300 cursor-pointer active:scale-95">
+                        ¡Sí, vamos! 🍿❤️
+                    </button>
+                    <button id="btn-no" type="button" 
+                        class="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs sm:text-sm font-medium border border-slate-300 transition-all duration-300 cursor-pointer active:scale-95">
+                        No 😢
+                    </button>
+                </div>
+                <div id="rsvp-accepted-box" class="hidden py-2 px-3 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-900 space-y-1">
+                    <p class="font-bold text-base sm:text-lg">¡Siii! Sabía que dirías que sí 🥳🍿</p>
+                    <p class="text-xs sm:text-sm">Mándame un mensajito por WhatsApp confirmando si prefieres las 7:20 o 9:40 en Asia ✨</p>
+                </div>
+            </div>
+
+            <!-- Botones de acción al pie de la carta -->
+            <div class="mt-6 flex items-center justify-center gap-3">
+                <button id="btn-replay-flight" type="button" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-900 border border-emerald-300 font-medium text-xs sm:text-sm transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                    <span>🕊️</span>
+                    <span>Ver volar de nuevo</span>
+                </button>
+                <button id="btn-more-hearts" type="button" class="py-2.5 px-4 rounded-xl bg-red-600 hover:bg-red-700 text-white font-medium text-xs sm:text-sm shadow-sm border border-amber-300/50 transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                    <span>Más magia</span>
+                    <span>❄️✨</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DE PERSONALIZACIÓN Y GENERADOR DE LINK -->
+    <section id="editor-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-md rounded-3xl p-6 sm:p-7 shadow-2xl border-2 border-amber-300 text-slate-900 max-h-[92vh] overflow-y-auto">
+            
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl">🎅🕊️</span>
+                    <h2 class="font-romantic text-xl font-bold text-red-700">Personalizar Carta Navideña</h2>
+                </div>
+                <button id="btn-close-editor" class="p-2 rounded-full text-slate-400 hover:text-red-700 hover:bg-red-50 transition-colors cursor-pointer" aria-label="Cerrar panel">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-600 mb-5">
+                Edita tu mensaje navideño, adjunta un video y genera tu enlace para enviárselo por WhatsApp.
+            </p>
+
+            <form id="customizer-form" class="space-y-4">
+                <!-- Campo: Para -->
+                <div>
+                    <label for="input-to" class="block text-xs font-semibold uppercase tracking-wider text-red-700 mb-1">
+                        Para (Nombre o apodo de ella)
+                    </label>
+                    <input type="text" id="input-to" maxlength="40" placeholder="Ej. Señorita Pollo..." 
+                        class="w-full px-4 py-2.5 rounded-xl bg-red-50/50 border border-red-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none text-sm text-slate-900 transition-all">
+                </div>
+
+                <!-- Campo: Mensaje -->
+                <div>
+                    <label for="input-msg" class="block text-xs font-semibold uppercase tracking-wider text-red-700 mb-1">
+                        Tu mensaje
+                    </label>
+                    <textarea id="input-msg" rows="4" maxlength="600" placeholder="Escribe aquí tu mensaje..." 
+                        class="w-full px-4 py-2.5 rounded-xl bg-red-50/50 border border-red-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none text-sm text-slate-900 transition-all resize-none"></textarea>
+                </div>
+
+                <!-- Campo: Firma -->
+                <div>
+                    <label for="input-from" class="block text-xs font-semibold uppercase tracking-wider text-red-700 mb-1">
+                        Firma
+                    </label>
+                    <input type="text" id="input-from" maxlength="40" placeholder="Ej. Con todo mi cariño 🎅✨" 
+                        class="w-full px-4 py-2.5 rounded-xl bg-red-50/50 border border-red-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none text-sm text-slate-900 transition-all">
+                </div>
+
+                <!-- Campo: Video (Subir archivo o URL directa) -->
+                <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-red-800">
+                            Video adjunto (opcional)
+                        </label>
+                        <button type="button" id="btn-clear-video" class="hidden text-xs text-red-600 hover:text-red-800 font-medium cursor-pointer">
+                            Quitar video
+                        </button>
+                    </div>
+
+                    <!-- Subir archivo desde dispositivo -->
+                    <div>
+                        <label for="input-video-file" class="flex items-center justify-center gap-2 w-full px-3 py-2.5 rounded-xl bg-white hover:bg-red-50 border border-dashed border-red-300 text-red-700 text-xs sm:text-sm font-medium cursor-pointer transition-colors">
+                            <span>📹</span>
+                            <span id="video-file-label">Elegir video de tu dispositivo</span>
+                        </label>
+                        <input type="file" id="input-video-file" accept="video/*" class="hidden">
+                    </div>
+
+                    <!-- O pegar URL directa -->
+                    <div>
+                        <label for="input-video-url" class="block text-[11px] text-slate-600 mb-1">
+                            O pega un enlace directo de video (.mp4, .webm, etc.)
+                        </label>
+                        <input type="url" id="input-video-url" placeholder="https://files.catbox.moe/tuvideo.mp4" 
+                            class="w-full px-3 py-2 rounded-xl bg-white border border-amber-200 focus:border-red-400 focus:ring-2 focus:ring-red-200 outline-none text-xs text-slate-900 transition-all">
+                    </div>
+                    <p id="video-local-note" class="hidden text-[11px] text-amber-800 bg-amber-100/80 border border-amber-300 rounded-lg px-2.5 py-1.5">
+                        💡 Los videos de tu dispositivo se ven aquí al instante; para compartir por enlace pega una URL pública de video (ej. de Catbox).
+                    </p>
+                </div>
+
+                <!-- Botón para actualizar vista previa y generar link -->
+                <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-semibold text-sm shadow-md border border-amber-300/60 transition-all cursor-pointer active:scale-[0.99]">
+                    Guardar y Generar Enlace 🎄
+                </button>
+            </form>
+
+            <!-- Caja con el enlace generado y botón de copiar -->
+            <div id="share-box" class="hidden mt-5 pt-4 border-t border-slate-200 space-y-2.5">
+                <label class="block text-xs font-semibold text-red-800">
+                    ¡Listo! Copia este enlace y mándaselo por WhatsApp:
+                </label>
+                <div class="flex items-center gap-2">
+                    <input type="text" id="generated-url" readonly 
+                        class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs text-slate-700 select-all outline-none">
+                    <button type="button" id="btn-copy-link" 
+                        class="shrink-0 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-medium transition-colors cursor-pointer">
+                        Copiar enlace
+                    </button>
+                </div>
+                <p id="copy-feedback" class="hidden text-xs text-emerald-700 font-medium text-center">
+                    ✅ ¡Enlace copiado! Listo para enviar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        /**
+         * Lógica principal de la Paloma Mensajera Navideña
+         * Maneja codificación URL, vuelo, nieve, carta festiva y video.
+         */
+        (function () {
+            // Valores por defecto navideños para Señorita Pollo
+            const DEFAULT_DATA = {
+                to: "Señorita Pollo",
+                msg: "Señorita Pollo,\n\nEsta paloma navideña viene a preguntarte si podemos ir mañana al cine a las 7:20 o 9:40 (ya sabes, en Asia). ¿Qué dices? 🍿🎬🎄",
+                from: "Con todo mi cariño 🎅✨",
+                videoUrl: "video_cine.mp4",
+                videoName: "Video especial"
+            };
+
+            let currentData = { ...DEFAULT_DATA };
+            let activeObjectUrl = null;
+            let isRecipientMode = false;
+
+            // Referencias del DOM
+            const doveWrapper = document.getElementById('dove-wrapper');
+            const recipientBadge = document.getElementById('recipient-badge');
+            const badgeToName = document.getElementById('badge-to-name');
+            const tapPrompt = document.getElementById('tap-prompt');
+            const btnOpenEnvelope = document.getElementById('btn-open-envelope');
+            
+            const letterModal = document.getElementById('letter-modal');
+            const letterTo = document.getElementById('letter-to');
+            const letterMessage = document.getElementById('letter-message');
+            const letterFrom = document.getElementById('letter-from');
+            const btnReplayFlight = document.getElementById('btn-replay-flight');
+            const btnMoreHearts = document.getElementById('btn-more-hearts');
+
+            const btnOpenEditor = document.getElementById('btn-open-editor');
+            const editorBtnLabel = document.getElementById('editor-btn-label');
+            const editorModal = document.getElementById('editor-modal');
+            const btnCloseEditor = document.getElementById('btn-close-editor');
+            const customizerForm = document.getElementById('customizer-form');
+            const inputTo = document.getElementById('input-to');
+            const inputMsg = document.getElementById('input-msg');
+            const inputFrom = document.getElementById('input-from');
+            const shareBox = document.getElementById('share-box');
+            const generatedUrlInput = document.getElementById('generated-url');
+            const btnCopyLink = document.getElementById('btn-copy-link');
+            const copyFeedback = document.getElementById('copy-feedback');
+            const snowContainer = document.getElementById('snow-container');
+
+            const letterVideoContainer = document.getElementById('letter-video-container');
+            const letterVideoPlayer = document.getElementById('letter-video-player');
+            const letterVideoCaption = document.getElementById('letter-video-caption');
+            const btnToggleLoop = document.getElementById('btn-toggle-loop');
+            const inputVideoFile = document.getElementById('input-video-file');
+            const videoFileLabel = document.getElementById('video-file-label');
+            const inputVideoUrl = document.getElementById('input-video-url');
+            const btnClearVideo = document.getElementById('btn-clear-video');
+            const videoLocalNote = document.getElementById('video-local-note');
+
+            // Referencias y frases para la pregunta interactiva Sí / No
+            const rsvpPrompt = document.getElementById('rsvp-prompt');
+            const rsvpButtonsContainer = document.getElementById('rsvp-buttons-container');
+            const rsvpAcceptedBox = document.getElementById('rsvp-accepted-box');
+            const btnYes = document.getElementById('btn-yes');
+            const btnNo = document.getElementById('btn-no');
+
+            const NO_PHRASES = [
+                "¿Estás segura, Señorita Pollo? 🥺",
+                "Piénsalo bien... ¡va a estar súper bonito! ✨",
+                "Tu novio se va a poner muy triste 😢💔",
+                "Mira que la paloma navideña voló desde lejos por ti 🕊️🎅",
+                "¿En serio me vas a decir que no? 😭",
+                "¡Habrá canchita y cita en Asia! 🍿🎬",
+                "Andaaaa, di que sí por favorcito 🙏🎄",
+                "Se me va a romper el corazoncito navideño 💔❄️",
+                "Última oportunidad antes de que el botón Sí tape todo 👀",
+                "¡Ya no queda otra opción más que decir que SÍ! 😄❤️"
+            ];
+            let noClickCount = 0;
+
+            /**
+             * Codifica un objeto JSON a Base64 seguro para URL
+             */
+            function encodeDataToBase64(obj) {
+                try {
+                    const jsonStr = JSON.stringify(obj);
+                    const utf8Bytes = new TextEncoder().encode(jsonStr);
+                    let binaryStr = '';
+                    utf8Bytes.forEach((b) => { binaryStr += String.fromCharCode(b); });
+                    return btoa(binaryStr).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+                } catch (e) {
+                    console.error("Error al codificar mensaje:", e);
+                    return "";
+                }
+            }
+
+            /**
+             * Decodifica el parámetro Base64 de la URL a objeto JSON
+             */
+            function decodeDataFromBase64(base64Url) {
+                try {
+                    let base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+                    while (base64.length % 4) { base64 += '='; }
+                    const binaryStr = atob(base64);
+                    const bytes = new Uint8Array(binaryStr.length);
+                    for (let i = 0; i < binaryStr.length; i++) {
+                        bytes[i] = binaryStr.charCodeAt(i);
+                    }
+                    const jsonStr = new TextDecoder().decode(bytes);
+                    return JSON.parse(jsonStr);
+                } catch (e) {
+                    console.warn("No se pudo leer el enlace personalizado, usando predeterminado.");
+                    return null;
+                }
+            }
+
+            /**
+             * Carga los datos desde la URL si existe el parámetro ?m=
+             */
+            function loadDataFromURL() {
+                const params = new URLSearchParams(window.location.search);
+                const encodedMsg = params.get('m');
+                if (encodedMsg) {
+                    const decoded = decodeDataFromBase64(encodedMsg);
+                    if (decoded && (decoded.to || decoded.msg)) {
+                        currentData = {
+                            to: decoded.to || DEFAULT_DATA.to,
+                            msg: decoded.msg || DEFAULT_DATA.msg,
+                            from: decoded.from || DEFAULT_DATA.from,
+                            videoUrl: decoded.videoUrl !== undefined ? decoded.videoUrl : DEFAULT_DATA.videoUrl,
+                            videoName: ""
+                        };
+                        isRecipientMode = true;
+                        editorBtnLabel.textContent = "Crear mi carta";
+                    }
+                }
+            }
+
+            /**
+             * Actualiza el contenido visual de la tarjeta y la etiqueta de la paloma
+             */
+            function renderMessageContent() {
+                badgeToName.textContent = currentData.to;
+                letterTo.textContent = currentData.to;
+                letterMessage.textContent = currentData.msg;
+                letterFrom.textContent = currentData.from;
+
+                if (currentData.videoUrl) {
+                    letterVideoPlayer.src = currentData.videoUrl;
+                    letterVideoCaption.textContent = currentData.videoName
+                        ? `🎬 ${currentData.videoName}`
+                        : "🎬 Video navideño especial";
+                    letterVideoContainer.classList.remove('hidden');
+                } else {
+                    letterVideoPlayer.pause();
+                    letterVideoPlayer.removeAttribute('src');
+                    letterVideoPlayer.load();
+                    letterVideoContainer.classList.add('hidden');
+                }
+            }
+
+            // Selección de video desde el dispositivo
+            inputVideoFile.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                if (activeObjectUrl) {
+                    URL.revokeObjectURL(activeObjectUrl);
+                }
+                activeObjectUrl = URL.createObjectURL(file);
+                currentData.videoUrl = activeObjectUrl;
+                currentData.videoName = file.name;
+
+                inputVideoUrl.value = "";
+                videoFileLabel.textContent = `📹 ${file.name}`;
+                btnClearVideo.classList.remove('hidden');
+                videoLocalNote.classList.remove('hidden');
+            });
+
+            // Escritura de URL externa de video
+            inputVideoUrl.addEventListener('input', () => {
+                if (inputVideoUrl.value.trim()) {
+                    if (activeObjectUrl) {
+                        URL.revokeObjectURL(activeObjectUrl);
+                        activeObjectUrl = null;
+                    }
+                    currentData.videoName = "";
+                    videoFileLabel.textContent = "Elegir video de tu dispositivo";
+                    videoLocalNote.classList.add('hidden');
+                    btnClearVideo.classList.remove('hidden');
+                } else if (!activeObjectUrl) {
+                    btnClearVideo.classList.add('hidden');
+                }
+            });
+
+            // Quitar video adjunto
+            btnClearVideo.addEventListener('click', () => {
+                if (activeObjectUrl) {
+                    URL.revokeObjectURL(activeObjectUrl);
+                    activeObjectUrl = null;
+                }
+                currentData.videoUrl = "";
+                currentData.videoName = "";
+                inputVideoFile.value = "";
+                inputVideoUrl.value = "";
+                videoFileLabel.textContent = "Elegir video de tu dispositivo";
+                btnClearVideo.classList.add('hidden');
+                videoLocalNote.classList.add('hidden');
+            });
+
+            // Alternar repetición en bucle del video
+            btnToggleLoop.addEventListener('click', () => {
+                letterVideoPlayer.loop = !letterVideoPlayer.loop;
+                btnToggleLoop.textContent = letterVideoPlayer.loop ? "🔁 Repetir: ON" : "🔁 Repetir: OFF";
+            });
+
+            /**
+             * Inicia el vuelo de entrada de la paloma y luego activa su flotación suave
+             */
+            function startDoveFlight() {
+                recipientBadge.classList.add('opacity-0');
+                tapPrompt.classList.add('opacity-0');
+                doveWrapper.classList.remove('dove-hovering', 'dove-flying-in');
+                void doveWrapper.offsetWidth;
+                doveWrapper.classList.add('dove-flying-in');
+
+                setTimeout(() => {
+                    recipientBadge.classList.remove('opacity-0');
+                }, 1400);
+
+                setTimeout(() => {
+                    doveWrapper.classList.remove('dove-flying-in');
+                    doveWrapper.classList.add('dove-hovering');
+                    tapPrompt.classList.remove('opacity-0');
+                }, 2550);
+            }
+
+            /**
+             * Genera copos de nieve cayendo suavemente en segundo plano
+             */
+            function startSnowfall() {
+                const flakes = ['❄️', '❅', '❆', '•'];
+                setInterval(() => {
+                    if (snowContainer.childElementCount > 32) return;
+                    const flake = document.createElement('span');
+                    flake.className = 'snowflake';
+                    flake.textContent = flakes[Math.floor(Math.random() * flakes.length)];
+                    flake.style.left = `${Math.random() * 100}vw`;
+                    flake.style.fontSize = `${10 + Math.random() * 14}px`;
+                    flake.style.setProperty('--drift', `${(Math.random() - 0.5) * 90}px`);
+                    const duration = 7 + Math.random() * 7;
+                    flake.style.animationDuration = `${duration}s`;
+                    snowContainer.appendChild(flake);
+                    setTimeout(() => flake.remove(), duration * 1000);
+                }, 420);
+            }
+
+            /**
+             * Lluvia festiva navideña al abrir el sobre o decir que Sí
+             */
+            function triggerChristmasBurst(count = 24) {
+                const icons = ['❄️', '🎄', '✨', '❤️', '🎁', '⭐'];
+                for (let i = 0; i < count; i++) {
+                    setTimeout(() => {
+                        const particle = document.createElement('span');
+                        particle.className = 'burst-particle';
+                        particle.textContent = icons[Math.floor(Math.random() * icons.length)];
+                        particle.style.left = `${Math.random() * 96}vw`;
+                        particle.style.top = `-5vh`;
+                        particle.style.fontSize = `${16 + Math.random() * 18}px`;
+                        particle.style.setProperty('--sway', `${(Math.random() - 0.5) * 120}px`);
+                        const duration = 2.8 + Math.random() * 2.5;
+                        particle.style.animationDuration = `${duration}s`;
+                        document.body.appendChild(particle);
+                        setTimeout(() => particle.remove(), duration * 1000);
+                    }, i * 55);
+                }
+            }
+
+            /**
+             * Abre el modal de la carta navideña y reproduce el video
+             */
+            function openLetter() {
+                renderMessageContent();
+                letterModal.classList.remove('hidden');
+                triggerChristmasBurst(28);
+                if (currentData.videoUrl) {
+                    letterVideoPlayer.currentTime = 0;
+                    letterVideoPlayer.play().catch(() => {});
+                }
+            }
+
+            // Eventos para abrir el sobre
+            doveWrapper.addEventListener('click', openLetter);
+            btnOpenEnvelope.addEventListener('click', openLetter);
+            doveWrapper.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openLetter();
+                }
+            });
+
+            // Cerrar carta y repetir vuelo de la paloma
+            btnReplayFlight.addEventListener('click', () => {
+                letterVideoPlayer.pause();
+                letterModal.classList.add('hidden');
+                startDoveFlight();
+            });
+
+            btnMoreHearts.addEventListener('click', () => {
+                triggerChristmasBurst(30);
+            });
+
+            // Lógica interactiva de los botones Sí / No (hasta 10 veces creciendo el Sí)
+            btnNo.addEventListener('click', () => {
+                const phraseIndex = Math.min(noClickCount, NO_PHRASES.length - 1);
+                rsvpPrompt.textContent = NO_PHRASES[phraseIndex];
+                noClickCount++;
+
+                // Aumentar progresivamente el tamaño del botón Sí
+                const scaleFactor = 1 + (noClickCount * 0.16);
+                const paddingX = 20 + (noClickCount * 5);
+                const paddingY = 10 + (noClickCount * 3);
+                const fontSize = Math.min(16 + (noClickCount * 2), 34);
+
+                btnYes.style.padding = `${paddingY}px ${paddingX}px`;
+                btnYes.style.fontSize = `${fontSize}px`;
+                btnYes.style.transform = `scale(${Math.min(scaleFactor, 1.45)})`;
+
+                // Reducir un poco el botón No hasta ocultarlo al llegar a 10 intentos
+                if (noClickCount >= 10) {
+                    btnNo.classList.add('hidden');
+                } else {
+                    const noScale = Math.max(1 - (noClickCount * 0.06), 0.55);
+                    btnNo.style.transform = `scale(${noScale})`;
+                }
+            });
+
+            btnYes.addEventListener('click', () => {
+                rsvpPrompt.textContent = "¡Sabía que aceptarías! 🎄❤️";
+                rsvpButtonsContainer.classList.add('hidden');
+                rsvpAcceptedBox.classList.remove('hidden');
+                triggerChristmasBurst(45);
+            });
+
+            // Abrir modal de personalización
+            btnOpenEditor.addEventListener('click', () => {
+                inputTo.value = currentData.to;
+                inputMsg.value = currentData.msg;
+                inputFrom.value = currentData.from;
+
+                if (activeObjectUrl) {
+                    inputVideoUrl.value = "";
+                    videoFileLabel.textContent = `📹 ${currentData.videoName || 'Video seleccionado'}`;
+                    btnClearVideo.classList.remove('hidden');
+                    videoLocalNote.classList.remove('hidden');
+                } else if (currentData.videoUrl) {
+                    inputVideoUrl.value = currentData.videoUrl;
+                    videoFileLabel.textContent = "Elegir video de tu dispositivo";
+                    btnClearVideo.classList.remove('hidden');
+                    videoLocalNote.classList.add('hidden');
+                } else {
+                    inputVideoUrl.value = "";
+                    videoFileLabel.textContent = "Elegir video de tu dispositivo";
+                    btnClearVideo.classList.add('hidden');
+                    videoLocalNote.classList.add('hidden');
+                }
+
+                copyFeedback.classList.add('hidden');
+                editorModal.classList.remove('hidden');
+            });
+
+            // Cerrar modal de personalización
+            btnCloseEditor.addEventListener('click', () => {
+                editorModal.classList.add('hidden');
+            });
+
+            editorModal.addEventListener('click', (e) => {
+                if (e.target === editorModal) {
+                    editorModal.classList.add('hidden');
+                }
+            });
+
+            // Guardar cambios y generar link compartible
+            customizerForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const cleanTo = inputTo.value.trim() || DEFAULT_DATA.to;
+                const cleanMsg = inputMsg.value.trim() || DEFAULT_DATA.msg;
+                const cleanFrom = inputFrom.value.trim() || DEFAULT_DATA.from;
+                const typedVideoUrl = inputVideoUrl.value.trim();
+
+                currentData.to = cleanTo;
+                currentData.msg = cleanMsg;
+                currentData.from = cleanFrom;
+
+                if (typedVideoUrl) {
+                    currentData.videoUrl = typedVideoUrl;
+                    currentData.videoName = "";
+                } else if (!activeObjectUrl) {
+                    currentData.videoUrl = "";
+                    currentData.videoName = "";
+                }
+
+                renderMessageContent();
+
+                // Construir enlace con datos codificados (excluyendo blob: temporal)
+                const sharePayload = {
+                    to: currentData.to,
+                    msg: currentData.msg,
+                    from: currentData.from,
+                    videoUrl: activeObjectUrl ? "" : currentData.videoUrl
+                };
+
+                const encoded = encodeDataToBase64(sharePayload);
+                const baseUrl = window.location.href.split('?')[0];
+                const finalShareUrl = encoded ? `${baseUrl}?m=${encoded}` : baseUrl;
+
+                generatedUrlInput.value = finalShareUrl;
+                shareBox.classList.remove('hidden');
+                copyFeedback.classList.add('hidden');
+            });
+
+            // Copiar enlace generado al portapapeles
+            btnCopyLink.addEventListener('click', () => {
+                generatedUrlInput.select();
+                generatedUrlInput.setSelectionRange(0, 99999);
+                try {
+                    document.execCommand('copy');
+                    copyFeedback.classList.remove('hidden');
+                } catch (err) {
+                    console.error("Error al copiar enlace:", err);
+                }
+            });
+
+            // Inicializar al cargar la ventana
+            window.addEventListener('load', () => {
+                loadDataFromURL();
+                renderMessageContent();
+                startSnowfall();
+                startDoveFlight();
+            });
+        })();
+    </script>
+</body>
+</html>
